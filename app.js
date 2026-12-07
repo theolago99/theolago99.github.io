@@ -199,6 +199,9 @@
       vid.src = s.src; vid.controls = true; vid.autoplay = true; vid.playsInline = true;
       if (v.thumb) vid.poster = v.thumb;
       player.appendChild(vid);
+      // se o navegador bloquear o play automático com som, toca sem som (o usuário liga o som no player)
+      var pr = vid.play();
+      if (pr && pr.catch) pr.catch(function () { vid.muted = true; vid.play().catch(function () {}); });
     } else {
       var ph = placeholder(v);
       ph.appendChild(el("small", null, "Vídeo de exemplo — adicione o link em dados.js"));
