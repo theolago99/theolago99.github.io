@@ -16,8 +16,8 @@ window.PORTFOLIO = {
   nome: "THÉO LAGO",
   cargo: "Editor de vídeo",
   sobre:
-    "Escreva aqui 2 ou 3 frases sobre você: o que edita, para quem já trabalhou " +
-    "e qual é o seu diferencial. Este texto aparece na seção Sobre.",
+    "Editor de vídeo. Trabalho com institucionais, videoaulas, documentais e conteúdo vertical " +
+    "para redes sociais, da montagem ao acabamento: ritmo, b-roll, legendas, trilha e sound design.",
 
   // Deixe vazio ("") o que não quiser mostrar.
   contato: {
@@ -29,55 +29,34 @@ window.PORTFOLIO = {
   },
 
   // id do vídeo que aparece grande no topo
-  destaque: "exemplo-1",
+  destaque: "abra-legal",
 
   categorias: [
     {
-      titulo: "Em destaque",
+      titulo: "Institucionais e documentais",
       videos: [
-        {
-          id: "exemplo-1",
-          titulo: "Título do seu melhor vídeo",
-          url: "",
-          ano: "2026",
-          funcao: "Edição · Motion · Cor",
-          ferramentas: "Premiere · After Effects",
-          descricao: "Descrição curta do projeto: o que era, qual foi o desafio e o resultado (views, retenção, cliente)."
-        },
-        { id: "exemplo-2", titulo: "Projeto exemplo 2", url: "", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Descrição do projeto." },
-        { id: "exemplo-3", titulo: "Projeto exemplo 3", url: "", ano: "2025", funcao: "Edição · Sound design", ferramentas: "Premiere · Audition", descricao: "Descrição do projeto." },
-        { id: "exemplo-4", titulo: "Projeto exemplo 4", url: "", ano: "2025", funcao: "Edição", ferramentas: "Premiere", descricao: "Descrição do projeto." },
-        { id: "exemplo-5", titulo: "Projeto exemplo 5", url: "", ano: "2025", funcao: "Edição", ferramentas: "DaVinci Resolve", descricao: "Descrição do projeto." }
+        { id: "abra-legal", titulo: "Abra Legal · Piloto", url: "videos/abra-legal.mp4", thumb: "capas/abra-legal.jpg", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Episódio piloto do projeto Abra Legal." },
+        { id: "ipo-humano", titulo: "IPO Humano", url: "videos/ipo-humano.mp4", thumb: "capas/ipo-humano.jpg", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Vídeo com locução do projeto IPO Humano." }
+        // { id: "dc01", titulo: "DC01", url: "videos/dc01.mp4", thumb: "capas/dc01.jpg", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Episódio completo, com cerca de 15 minutos." }
       ]
     },
     {
-      titulo: "Videoaulas e institucionais",
+      titulo: "Videoaulas",
       videos: [
-        { id: "aula-1", titulo: "Videoaula exemplo 1", url: "", ano: "2026", funcao: "Edição · B-roll · Trilha", ferramentas: "Premiere", descricao: "Descrição do projeto." },
-        { id: "aula-2", titulo: "Videoaula exemplo 2", url: "", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Descrição do projeto." },
-        { id: "aula-3", titulo: "Institucional exemplo", url: "", ano: "2025", funcao: "Edição · Motion", ferramentas: "After Effects", descricao: "Descrição do projeto." },
-        { id: "aula-4", titulo: "Videoaula exemplo 3", url: "", ano: "2025", funcao: "Edição", ferramentas: "Premiere", descricao: "Descrição do projeto." }
+        { id: "a360-aula", titulo: "A360 · Aula 1", url: "videos/a360-aula.mp4", thumb: "capas/a360-aula.jpg", ano: "2026", funcao: "Edição · B-roll · Trilha", ferramentas: "Premiere", descricao: "Videoaula editada para a A360." }
       ]
     },
     {
-      titulo: "Shorts e Reels",
+      titulo: "Reels e Shorts",
       vertical: true,
       videos: [
-        { id: "short-1", titulo: "Short exemplo 1", url: "", ano: "2026", funcao: "Edição · Legendas", ferramentas: "Premiere", descricao: "Descrição do projeto." },
-        { id: "short-2", titulo: "Short exemplo 2", url: "", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Descrição do projeto." },
-        { id: "short-3", titulo: "Short exemplo 3", url: "", ano: "2026", funcao: "Edição", ferramentas: "CapCut", descricao: "Descrição do projeto." },
-        { id: "short-4", titulo: "Short exemplo 4", url: "", ano: "2025", funcao: "Edição", ferramentas: "Premiere", descricao: "Descrição do projeto." },
-        { id: "short-5", titulo: "Short exemplo 5", url: "", ano: "2025", funcao: "Edição", ferramentas: "Premiere", descricao: "Descrição do projeto." },
-        { id: "short-6", titulo: "Short exemplo 6", url: "", ano: "2025", funcao: "Edição", ferramentas: "Premiere", descricao: "Descrição do projeto." }
-      ]
-    },
-    {
-      titulo: "Gameplay e cortes",
-      videos: [
-        { id: "game-1", titulo: "Melhores momentos exemplo", url: "", ano: "2026", funcao: "Corte · Memes · SFX", ferramentas: "Premiere", descricao: "Descrição do projeto." },
-        { id: "game-2", titulo: "Corte exemplo 2", url: "", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Descrição do projeto." },
-        { id: "game-3", titulo: "Corte exemplo 3", url: "", ano: "2025", funcao: "Edição", ferramentas: "Premiere", descricao: "Descrição do projeto." },
-        { id: "game-4", titulo: "Corte exemplo 4", url: "", ano: "2025", funcao: "Edição", ferramentas: "Premiere", descricao: "Descrição do projeto." }
+        { id: "baon-teaser", titulo: "BAON · Teaser", url: "videos/baon-teaser.mp4", thumb: "capas/baon-teaser.jpg", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Teaser vertical para redes sociais." },
+        { id: "a360-magna", titulo: "A360 · Magna Alunos", url: "videos/a360-magna.mp4", thumb: "capas/a360-magna.jpg", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Vídeo vertical da A360 com alunos." },
+        { id: "a360-patrocinadores", titulo: "A360 · Patrocinadores", url: "videos/a360-patrocinadores.mp4", thumb: "capas/a360-patrocinadores.jpg", ano: "2026", funcao: "Edição · Legendas", ferramentas: "Premiere", descricao: "Vídeo vertical legendado para patrocinadores." },
+        { id: "kritique-01", titulo: "Kritikê · Corte 1", url: "videos/kritique-01.mp4", thumb: "capas/kritique-01.jpg", ano: "2026", funcao: "Corte · Legendas", ferramentas: "Premiere", descricao: "Corte vertical de podcast." },
+        { id: "kritique-02", titulo: "Kritikê · Corte 2", url: "videos/kritique-02.mp4", thumb: "capas/kritique-02.jpg", ano: "2026", funcao: "Corte · Legendas", ferramentas: "Premiere", descricao: "Corte vertical de podcast." },
+        { id: "kritique-03", titulo: "Kritikê · Corte 3", url: "videos/kritique-03.mp4", thumb: "capas/kritique-03.jpg", ano: "2026", funcao: "Corte · Legendas", ferramentas: "Premiere", descricao: "Corte vertical de podcast." },
+        { id: "beyou-reels", titulo: "BeYou · Reels", url: "videos/beyou-reels.mp4", thumb: "capas/beyou-reels.jpg", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Reels para redes sociais." }
       ]
     }
   ]

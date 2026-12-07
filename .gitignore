@@ -1,0 +1,10 @@
+# Originais pesados ficam fora do GitHub; só entra o que estiver em videos/ e capas/
+*.zip
+*.mp4
+*.mov
+*.mkv
+drive-download-*/
+originais/
+ipo_humano_loc_v5_13.06
+!videos/*.mp4
+videos/*.tmp.mp4
