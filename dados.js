@@ -36,8 +36,8 @@ window.PORTFOLIO = {
       titulo: "Institucionais e documentais",
       videos: [
         { id: "abra-legal", titulo: "Abra Legal · Piloto", url: "videos/abra-legal.mp4", thumb: "capas/abra-legal.jpg", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Episódio piloto do projeto Abra Legal." },
-        { id: "ipo-humano", titulo: "IPO Humano", url: "videos/ipo-humano.mp4", thumb: "capas/ipo-humano.jpg", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Vídeo com locução do projeto IPO Humano." }
-        // { id: "dc01", titulo: "DC01", url: "videos/dc01.mp4", thumb: "capas/dc01.jpg", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Episódio completo, com cerca de 15 minutos." }
+        { id: "ipo-humano", titulo: "IPO Humano", url: "videos/ipo-humano.mp4", thumb: "capas/ipo-humano.jpg", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Vídeo com locução do projeto IPO Humano." },
+        { id: "dc01", titulo: "DC01", url: "videos/dc01.mp4", thumb: "capas/dc01.jpg", ano: "2026", funcao: "Edição", ferramentas: "Premiere", descricao: "Episódio completo, com cerca de 15 minutos." }
       ]
     },
     {
