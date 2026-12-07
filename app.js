@@ -185,7 +185,7 @@
     if (!modal.classList.contains("open")) lastFocus = document.activeElement;
 
     player.className = "player" + (cat.vertical ? " vertical" : "");
-    player.textContent = "";
+    stopMedia();
     if (s.type === "iframe") {
       var f = el("iframe");
       f.src = s.embed;
@@ -196,12 +196,12 @@
       player.appendChild(f);
     } else if (s.type === "file") {
       var vid = el("video");
-      vid.src = s.src; vid.controls = true; vid.autoplay = true; vid.playsInline = true;
+      vid.src = s.src; vid.controls = true; vid.playsInline = true; vid.preload = "metadata";
       if (v.thumb) vid.poster = v.thumb;
       player.appendChild(vid);
       vid.muted = false; vid.volume = 1;
-      var pr = vid.play();
-      if (pr && pr.catch) pr.catch(function () {}); // se o navegador bloquear, o play fica no botão do player, com som
+      // só toca sozinho quando a pessoa clicou; link direto (#v=) abre parado
+      if (!fromHash) { var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {}); }
     } else {
       var ph = placeholder(v);
       ph.appendChild(el("small", null, "Vídeo de exemplo — adicione o link em dados.js"));
@@ -231,11 +231,20 @@
     if (!modal.classList.contains("open")) return;
     modal.classList.remove("open");
     modal.setAttribute("aria-hidden", "true");
-    player.textContent = ""; // para o vídeo
+    stopMedia();
     document.body.classList.remove("locked");
     history.replaceState(null, "", location.pathname + location.search);
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
+
+  function stopMedia() {
+    player.querySelectorAll("video").forEach(function (v) { v.pause(); v.removeAttribute("src"); v.load(); });
+    player.textContent = ""; // remove iframes (YouTube/Vimeo/Drive) e para o som
+  }
+  // nada toca em segundo plano: ao trocar de aba ou minimizar, pausa
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) player.querySelectorAll("video").forEach(function (v) { v.pause(); });
+  });
 
   modal.addEventListener("click", function (e) {
     if (e.target.closest("[data-close]")) close();
