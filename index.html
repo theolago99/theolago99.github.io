@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio de vídeo</title>
+<meta name="description" content="Portfólio de edição de vídeo.">
+<meta name="theme-color" content="#0b0b0f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#topo" id="logo"></a>
+  <nav class="nav-links">
+    <a href="#topo">Início</a>
+    <a href="#trabalhos">Trabalhos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="topo">
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="hero-bg"></div>
+    <div class="hero-fade"></div>
+    <div class="hero-content">
+      <p class="hero-kicker" id="hero-kicker"></p>
+      <h1 id="hero-title"></h1>
+      <p class="hero-meta" id="hero-meta"></p>
+      <p class="hero-desc" id="hero-desc"></p>
+      <div class="hero-actions">
+        <button class="btn btn-play" id="hero-play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Assistir
+        </button>
+        <a class="btn btn-ghost" href="#trabalhos">Ver todos os trabalhos</a>
+      </div>
+    </div>
+  </section>
+
+  <div id="trabalhos" class="rows"></div>
+
+  <section class="about" id="sobre">
+    <h2>Sobre</h2>
+    <p id="sobre-texto"></p>
+  </section>
+
+  <footer class="contact" id="contato">
+    <h2>Contato</h2>
+    <div class="contact-links" id="contato-links"></div>
+    <p class="copy" id="copy"></p>
+  </footer>
+</main>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="modal-close" data-close aria-label="Fechar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="player" id="player"></div>
+    <div class="modal-info">
+      <h2 id="m-title"></h2>
+      <div class="chips" id="m-chips"></div>
+      <p id="m-desc"></p>
+      <h3 id="m-more-title">Mais desta categoria</h3>
+      <div class="more" id="m-more"></div>
+    </div>
+  </div>
+</div>
+
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
